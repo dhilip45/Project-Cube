@@ -1,0 +1,646 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff; /* FIX: prevent hero bg leaking */
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: transparent;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 20;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c6b40;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-icon {
+  width: 22px;
+  cursor: pointer;
+}
+
+.shop-btn {
+  background: #0f833c;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  min-height: 100vh; /* FIX */
+  display: flex;
+  align-items: center;
+  padding: 150px 60px;
+  background-image: url("assets/images/hero/hero-banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.badge {
+  background: #e0f3e7;
+  padding: 10px 20px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+h1 {
+  font-size: 52px;
+  color: #003400;
+  font-weight: 800;
+}
+
+.stats {
+  display: flex;
+  gap: 50px;
+  margin: 25px 0;
+}
+
+.stats h2 {
+  font-size: 40px;
+  color: #003400;
+}
+
+.big {
+  padding: 14px 35px;
+  font-size: 18px;
+}
+
+/* ================= PRODUCT SECTION ================= */
+.product-section {
+  background: #ffffff;
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.product-container {
+  width: 1328px;
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.product-gallery {
+  width: 55%;
+}
+
+/* RIGHT SIDE */
+.product-details {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.product-details .title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #003400;
+}
+
+.rating {
+  color: #0f833c;
+  font-size: 14px;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* ================= IMAGE ================= */
+.main-image-wrapper {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+#mainImage {
+  width: 100%;
+  border-radius: 16px;
+}
+
+/* ARROWS */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.arrow.left {
+  left: 14px;
+}
+.arrow.right {
+  right: 14px;
+}
+
+/* THUMBNAILS */
+.thumb-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.thumb {
+  width: 23%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.25s ease;
+}
+
+.thumb.active {
+  border-color: #4caf50;
+}
+
+/* ================= SUBSCRIPTION CARD ================= */
+.subscription-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px;
+  position: relative;
+}
+
+.tag {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #0f833c;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* PLAN */
+.plan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 15px;
+}
+
+.plan label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #003400;
+}
+
+.price .old {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+/* FRAGRANCE OPTIONS */
+.subscription-card p {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 14px;
+}
+
+.fragrance-options {
+  display: flex;
+  gap: 16px;
+  margin: 14px 0 20px;
+}
+
+.fragrance-options img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  border: 2px solid #e5e5e5;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.fragrance-options img:hover {
+  border-color: #0f833c;
+  transform: scale(1.05);
+}
+
+/* INCLUDED */
+.include-grid {
+  display: flex;
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.include-grid .box {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+  background: #fafafa;
+  font-size: 13px;
+}
+
+.include-grid img {
+  width: 55px;
+}
+
+/* BULLETS */
+.points {
+  margin-top: 16px;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.points li {
+  margin-bottom: 6px;
+}
+
+/* CTA */
+.add-to-cart {
+  margin-top: 25px;
+  width: 100%;
+  padding: 15px;
+  background: #0f833c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.add-to-cart:hover {
+  background: #0d6d30;
+}
+/* Collection Section */
+/* ================= COLLECTION SECTION ================= */
+.collection-section {
+  padding: 120px 0; /* replaces top:2182px */
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+.collection-container {
+  width: 1327px; /* EXACT WIDTH */
+  height: 712px; /* EXACT HEIGHT */
+  display: flex;
+  gap: 80px;
+  align-items: center;
+}
+
+/* LEFT SIDE */
+.collection-left {
+  width: 45%;
+}
+
+.collection-left h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #003400;
+  margin-bottom: 30px;
+}
+
+/* ACCORDION */
+.accordion {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: #003400;
+}
+
+.accordion p {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.accordion .icon {
+  font-size: 20px;
+  color: #0f833c;
+}
+
+/* RIGHT SIDE IMAGE */
+.collection-right {
+  width: 55%;
+  height: 100%;
+}
+
+.collection-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+/* Stats Section */
+/* ================= STATS SECTION ================= */
+.stats-section {
+  margin-top: 120px; /* replaces top:2991px */
+  display: flex;
+  justify-content: center;
+}
+
+.stats-container {
+  width: 1458.28px; /* EXACT WIDTH */
+  height: 201.25px; /* EXACT HEIGHT */
+  background: linear-gradient(90deg, #063b1f, #0b6a3a);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 100px;
+  border-radius: 6px;
+}
+
+/* STAT ITEM */
+.stat-item {
+  text-align: center;
+  color: #ffffff;
+  max-width: 220px;
+}
+
+.stat-item h3 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.stat-item p {
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+/* Comparison Section */
+/* ================= COMPARISON SECTION ================= */
+/* ================= COMPARISON SECTION ================= */
+.comparison-section {
+  margin: 160px auto 0; /* replaces top:3262px */
+  width: 950.14px; /* EXACT WIDTH */
+  min-height: 1000.72px;
+  text-align: center;
+}
+
+.comparison-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0b3d20;
+  margin-bottom: 50px;
+}
+
+/* TABLE */
+.comparison-table {
+  border-top: 1px solid #ddd;
+}
+
+/* HEADER */
+.table-header {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(4, 1fr);
+  align-items: center;
+  padding: 24px 0;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.highlight {
+  background: #eefaf2;
+  border-radius: 12px;
+}
+
+/* ROWS */
+.row {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(4, 1fr);
+  align-items: center;
+  border-top: 1px solid #e5e5e5;
+}
+
+.cell {
+  padding: 18px 0;
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+}
+
+.label {
+  text-align: left;
+  font-weight: 600;
+  color: #666;
+}
+
+/* ICONS */
+.check {
+  color: #0f833c;
+  font-weight: 700;
+}
+
+.cross {
+  color: #999;
+}
+
+/* CTA */
+.risk-btn {
+  margin-top: 60px;
+  padding: 14px 34px;
+  background: #0f833c;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+/* ================= FOOTER ================= */
+.footer {
+  background: #063b1f;
+  margin-top: 140px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-container {
+  width: 1460px;
+  min-height: 391.52px;
+  padding: 70px 80px;
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+}
+
+/* LEFT */
+.footer-logo {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links li {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+/* CENTER */
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 70px;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.social-item i {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #32e15a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+/* RIGHT */
+.footer-newsletter {
+  max-width: 420px;
+}
+
+.newsletter-title {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px; /* ✅ GAP FIXED */
+  margin-bottom: 14px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #ffffff55;
+  background: transparent;
+  color: #fff;
+  outline: none;
+}
+
+.newsletter-form button {
+  background: #7a4a10;
+  color: #fff;
+  border: none;
+  padding: 0 24px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.newsletter-note {
+  font-size: 11px;
+  opacity: 0.7;
+  line-height: 1.5;
+}
+
+.newsletter-note span {
+  text-decoration: underline;
+  cursor: pointer;
+}
