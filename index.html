@@ -13,28 +13,31 @@
 
   <body>
     <!-- NAVBAR -->
-    <header class="navbar">
+    <header class="navbar" id="Home">
       <div class="logo">GTG</div>
 
-      <nav>
+      <nav class="nav" id="mobileNav">
         <ul class="nav-links">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Shop</a></li>
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#Shop">Shop</a></li>
           <li><a href="#">Fragrances</a></li>
-          <li><a href="#">About Us</a></li>
+          <li><a href="#About">About Us</a></li>
           <li><a href="#">Blog</a></li>
           <li><a href="#">Contact</a></li>
         </ul>
       </nav>
 
       <div class="nav-right">
-        <img src="assets/icons/search-white.png" class="search-icon" />
-        <button class="shop-btn">Shop Now</button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
       </div>
     </header>
 
     <!-- HERO SECTION -->
-    <section class="hero">
+    <section class="hero" id="#About">
       <div class="hero-content">
         <div class="badge">
           <span>4.9 ⭐ Awarded the best perfume in the world</span>
@@ -62,7 +65,7 @@
     </section>
 
     <!-- PRODUCT SECTION -->
-    <section class="product-section">
+    <section class="product-section" id="Shop">
       <div class="product-container">
         <!-- LEFT SIDE : GALLERY -->
         <div class="product-gallery">
@@ -92,7 +95,7 @@
         </div>
 
         <!-- RIGHT SIDE : DETAILS -->
-        <div class="product-details">
+        <div class="product-details" id="#Shop-Now">
           <h1 class="title">GTG Perfumes</h1>
           <div class="rating">⭐⭐⭐⭐⭐ <span>4.7 (999+ reviews)</span></div>
 
@@ -112,36 +115,55 @@
               <div class="price">$99.99 <span class="old">$146</span></div>
             </div>
 
-            <p>Choose a Fragrance</p>
-
+            <h4>Choose a Fragrance</h4>
             <div class="fragrance-options">
-              <img src="assets/Products/Perfume-R-Sm1.png" />
-              <img src="assets/Products/Perfume-R-Sm-2.png" />
-              <img src="assets/Products/Perfume-R-Sm-3.png" />
+              <label
+                ><input type="radio" name="frag1" checked /><img
+                  src="assets/Products/Perfume-R-Sm1.png"
+              /></label>
+              <label
+                ><input type="radio" name="frag1" /><img
+                  src="assets/Products/Perfume-R-Sm-2.png"
+              /></label>
+              <label
+                ><input type="radio" name="frag1" /><img
+                  src="assets/Products/Perfume-R-Sm-3.png"
+              /></label>
             </div>
 
-            <p>What's Included</p>
-
+            <h4>What’s Included</h4>
             <div class="include-grid">
-              <div class="box">
+              <div class="small-box">
                 <p>Every 30 Days</p>
                 <img src="assets/Products/Perfume-R-Sm1.png" />
               </div>
-              <div class="box">
-                <p>One Time (Free)</p>
-                <img src="assets/Products/Perfume-R-Sm1.png" />
+
+              <div class="large-box">
+                <p>One Time <b>(Free)</b></p>
+                <div class="multi-img">
+                  <img src="assets/Products/Perfume-R-Sm1.png" />
+                  <img src="assets/Products/Perfume-R-Sm-2.png" />
+                  <img src="assets/Products/Perfume-R-Sm-3.png" />
+                </div>
               </div>
             </div>
 
             <ul class="points">
-              <li>1 Bottle Shipped Monthly</li>
-              <li>Free Sampler Included</li>
-              <li>50% OFF Shipping</li>
-              <li>Pause Or Cancel Anytime</li>
-              <li>28 Day Money Back Guarantee</li>
+              <li>✔ 1 Bottle Shipped Monthly</li>
+              <li>✔ Free Sampler</li>
+              <li>✔ 50% OFF Shipping</li>
+              <li>✔ Pause or Cancel Anytime</li>
+              <li>✔ 28-Day Money Back Guarantee</li>
             </ul>
           </div>
 
+          <div class="plan">
+            <label>
+              <input type="radio" />
+              double Subscription
+            </label>
+            <div class="price">$99.99 <span class="old">$146</span></div>
+          </div>
           <button class="add-to-cart">Add to Cart</button>
         </div>
       </div>
